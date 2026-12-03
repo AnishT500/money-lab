@@ -291,3 +291,30 @@ body{line-height:1.65}.site-header{background:#fffefa;position:relative;z-index:
   .library-head { margin-top:26px; }
   .savings-inputs { grid-template-columns:1fr; }
 }
+
+/* Demo polish */
+.auth-button[data-action="sign-in"] {
+  display:inline-flex; align-items:center; gap:7px; background:white;
+}
+.auth-button .auth-provider { margin-left:-4px; }
+.payday-cover { background:radial-gradient(ellipse at 85% 25%,#28644f,transparent 58%),#143c32; }
+.cover-copy > p { line-height:1.55; }
+.cover-details { font-size:14px; }
+.tile-copy > span { font-family:var(--sans); font-size:13px; }
+.library-grid .resource-action {font-size:15px}
+.lesson-content .lede, .reading-page > p:not(.fineprint) {
+  font-size:clamp(17px,2vw,20px); line-height:1.65;
+}
+.reading-page .article-block p {font-size:17px}
+.lesson-content h1,.reading-page h1 {font-size:clamp(33px,4.4vw,54px)}
+.savings-calculator { background:#174c3d; color:#fffef8; }
+.savings-calculator input { color:var(--ink); }
+.savings-calculator output { display:block; color:#fffef8; padding:12px 0 0; border-top:1px solid #85a597; }
+.credit-cards {margin:32px 0;}
+.study-card {margin-top:10px; padding:17px 19px; border:1px solid var(--line); border-radius:12px; background:var(--white);}
+.study-card[open] {background:var(--wash)}
+.study-card summary {cursor:pointer; font-size:17px; font-weight:650;}
+.study-card summary span {display:block;margin:7px 0 0 20px;font-size:14px;font-weight:500;color:var(--muted)}
+.study-card[open] summary span {display:none}
+.study-card p {margin:12px 0 0 20px}
+@media(max-width:420px){.auth-button .auth-provider{display:none}}
