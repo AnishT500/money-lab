@@ -177,3 +177,93 @@ body{line-height:1.65}.site-header{background:#fffefa;position:relative;z-index:
 @keyframes stub-wave-arm{0%,55%,100%{rotate:0deg}65%,85%{rotate:9deg}75%,95%{rotate:-7deg}}
 @keyframes stub-celebrate{0%,100%{translate:0 0;rotate:0deg}35%{translate:0 -22px;rotate:-10deg}65%{translate:0 -12px;rotate:10deg}}
 @media(prefers-reduced-motion:reduce){.reveal-on-scroll{opacity:1;transform:none}.receipt,.hero-coin,.mascot,.stub-arms{animation:none!important;translate:none!important;rotate:none!important;scale:none!important}.icon-motion-wrap{transform:none!important}}
+
+/* Printed field guide */
+:root {
+  --paper: #f8f6ee;
+  --white: #fffef8;
+  --green: #174c3d;
+  --ink: #1c322b;
+  --wash: #e6eddf;
+  --line: #d5dace;
+  --display: Georgia, 'Times New Roman', serif;
+}
+.site-header {background: var(--paper)}
+.brand {font-family: var(--display); font-size: 28px; letter-spacing: -.07em}
+.brand-mark {width: 31px}
+.payday-cover {
+  display: grid;
+  grid-template-columns: minmax(0,1.05fr) minmax(0,1fr);
+  align-items: center;
+  margin: 28px 0 50px;
+  padding: clamp(30px,4.4vw,65px);
+  overflow: hidden;
+  border-radius: 26px;
+  background: #153f34;
+  color: #fff9e7;
+}
+.cover-copy h1, .index-heading h2, .page-head h1, .overview-head h1,
+.lesson-content > h1, .reading-page h1, .completion-heading h1,
+.home-extras h2, .progress-course h2, .activity-feature h2 {
+  font-family: var(--display);
+  font-weight: 400;
+  letter-spacing: -.055em;
+}
+.cover-copy h1 {font-size: clamp(56px,6.4vw,94px); line-height: .98}
+.cover-copy h1 em {color: #f7d590; font-weight: 400}
+.cover-copy > p {max-width: 38ch; margin: 22px 0; font-size: clamp(16px,1.4vw,19px); color:#e0e9dd}
+.cover-actions, .cover-details {display:flex; align-items:center; gap:16px; flex-wrap:wrap}
+.cover-actions .btn {background:#ffefc4; color:#163d31; border-color:transparent}
+.cover-actions .btn:hover {background:#fff8e4}
+.cover-actions a:focus-visible {outline-color:white}
+.cover-details {color:#d6e4d7; font-size:12px; gap:8px; margin-top:18px}
+.cover-details .icon {width:15px;height:15px}
+.cover-art {width:min(100%,420px); aspect-ratio:1.14; position:relative; justify-self:center; isolation:isolate}
+.coin-disc {position:absolute; inset:1% 9%; border-radius:50%; background:repeating-linear-gradient(-35deg,#dcd7ae 0 1px,#efe6bf 1px 7px); transform:rotate(-9deg)}
+.cover-stub {position:absolute; height:91%; width:72%; object-fit:contain; left:7%; top:-1%; transform:rotate(-8deg); filter:drop-shadow(8px 10px 0 #173c3325)}
+.pay-slip,.repair-bill {display:grid; background:#fff9e8; color:#203e31; font-family:var(--mono); box-shadow:0 6px 16px #163b3224}
+.pay-slip {position:absolute; right:0; bottom:2%; transform:rotate(7deg); padding:12px 21px 14px; border-top:4px solid #d4a754}
+.pay-slip span,.repair-bill span {font-size:11px}
+.pay-slip strong,.repair-bill b {font-size:clamp(24px,3vw,38px); line-height:1.25; letter-spacing:-.07em}
+.pay-slip .barcode {margin:6px 0 0; width:100%; height:10px}
+.index-heading {display:flex; justify-content:space-between; align-items:baseline; gap:12px; margin-bottom:20px}
+.index-heading h2 {font-size:clamp(30px,3.3vw,48px)}
+.index-heading > span,.tile-copy > span {font:12px var(--mono);color:#526357}
+.activity-tiles {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.activity-tile {position:relative; background:var(--white);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.activity-tile:hover,.activity-tile:focus-visible {border-color:var(--green);box-shadow:0 6px 16px #244b3514}
+.tile-art {height:128px;display:grid;place-items:center;background:#d7e4cb;border-bottom:1px solid #213a2914}
+.tile-art img {width:80%;height:105px;object-fit:contain}
+.tile-quiz .tile-art {background:#eadfc8}
+.tile-lab .tile-art {background:#dae5e3}
+.tile-scenarios .tile-art {background:#ead1bd}
+.repair-bill {padding:10px 17px;transform:rotate(-7deg);border-top:2px dashed #b99771}
+.tile-copy {padding:16px 18px 46px}
+.tile-copy h3 {font-size:21px;margin:8px 0}
+.tile-copy p {color:var(--muted);font-size:14px;line-height:1.45}
+.activity-tile > .icon {position:absolute;right:18px;bottom:14px;width:19px}
+.home-extras {margin-top:28px;padding:28px 0}
+.overview-head,.page-head {background:#e6eddf;border:1px solid var(--line);border-radius:18px;padding:clamp(20px,3vw,38px)}
+.feature-stub,.overview-stub {width:110px;height:150px;object-fit:contain}
+.feature-stub {margin-right:75px;transform:rotate(-6deg)}
+.budget-art {width:100px;height:54px;object-fit:contain}
+.story-stub {width:55px;height:74px;object-fit:contain}
+.checklist-art {width:100%;height:100%;object-fit:contain}
+.lesson-content .lesson-location,.budget-receipt .receipt-amount {font-variant-numeric:tabular-nums}
+.budget-receipt {border-top:5px solid var(--green)}
+@media(max-width:900px) {
+  .activity-tiles {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .payday-cover {gap:16px;padding:32px}
+}
+@media(max-width:650px) {
+  .payday-cover {grid-template-columns:1fr;gap:24px;margin:16px 0 32px;padding:28px 22px;border-radius:18px}
+  .cover-art {width:min(78%,280px)}
+  .cover-actions {gap:10px 16px}
+  .cover-copy h1 {font-size:clamp(50px,13vw,70px)}
+  .tile-copy {padding:13px 13px 36px}
+  .tile-copy h3 {font-size:18px}
+  .tile-art {height:100px}
+  .tile-art img {height:82px}
+  .activity-tiles {gap:10px}
+  .repair-bill b {font-size:24px}
+}
