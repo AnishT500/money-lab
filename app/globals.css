@@ -318,3 +318,46 @@ body{line-height:1.65}.site-header{background:#fffefa;position:relative;z-index:
 .study-card[open] summary span {display:none}
 .study-card p {margin:12px 0 0 20px}
 @media(max-width:420px){.auth-button .auth-provider{display:none}}
+
+/* Budget preview and guided activity */
+.payday-cover {gap:clamp(20px,5vw,76px)}
+.budget-preview-wrap {position:relative;padding:14px 8px 9px 32px;min-width:0}
+.budget-preview-stub {position:absolute;z-index:1;left:-14px;bottom:-13px;width:104px;height:125px;object-fit:contain;transform:rotate(-10deg);pointer-events:none}
+.budget-preview {display:block;background:#faf7ed;color:var(--ink);border:1px solid #dce9dd;border-radius:18px;padding:23px 24px 22px 46px;box-shadow:0 18px 40px #0b251e61}
+.budget-preview:hover {background:#fffef6}
+.budget-preview:focus-visible {outline:3px solid #f2d38d}
+.budget-preview-title,.budget-preview-row,.budget-preview p,.budget-preview-link {display:flex;align-items:center;justify-content:space-between;gap:12px}
+.budget-preview-title {justify-content:flex-start;font-size:19px}
+.budget-preview-title .icon {width:20px;height:20px}
+.budget-preview p {margin:18px 0 8px;font-size:14px}
+.budget-preview p strong {font-size:32px;line-height:1;letter-spacing:-.06em;font-variant-numeric:tabular-nums}
+.budget-preview-bar {display:grid;grid-template-columns:2fr 1fr 1fr;gap:4px;overflow:hidden;border-radius:8px;margin:14px 0}
+.budget-preview-bar span {height:9px;background:#235747}
+.budget-preview-bar span:nth-child(2),.budget-preview-row:nth-child(5) i {background:#7ea28b}
+.budget-preview-bar span:nth-child(3),.budget-preview-row:nth-child(6) i {background:#cfb67b}
+.budget-preview-row {font-size:15px;padding:5px 0;font-variant-numeric:tabular-nums}
+.budget-preview-row span {display:flex;align-items:center;gap:9px}
+.budget-preview-row i {display:inline-block;width:9px;height:9px;border-radius:50%;background:#235747}
+.budget-preview-link {border-top:1px solid #cfdcd0;margin-top:14px;padding-top:13px;font-size:14px;font-weight:700}
+.budget-preview-link .icon {width:18px;height:18px}
+.lesson-previews {margin:44px 0 28px;padding:24px;background:var(--wash);border-radius:18px}
+.lesson-previews h2 {margin-bottom:14px}
+.activity-progress {display:grid;gap:8px;margin-bottom:20px;color:var(--ink)}
+.activity-progress > div {display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-size:14px}
+.activity-progress progress {width:100%;height:7px;border:0;border-radius:9px;overflow:hidden;appearance:none;background:var(--wash);color:var(--green)}
+.activity-progress progress::-webkit-progress-bar {background:var(--wash)}
+.activity-progress progress::-webkit-progress-value {background:var(--green)}
+.activity-progress progress::-moz-progress-bar {background:var(--green)}
+.repair-comparison {margin:26px 0;padding:clamp(14px,3vw,27px);border:1px solid var(--line);border-radius:17px;background:var(--white)}
+.repair-comparison table {width:100%;border-collapse:collapse;font-size:clamp(14px,1.9vw,18px);font-variant-numeric:tabular-nums}
+.repair-comparison caption {text-align:left;font-weight:700;font-size:clamp(18px,2.5vw,24px);margin-bottom:12px}
+.repair-comparison th,.repair-comparison td {padding:13px 9px;border-bottom:1px solid var(--line);text-align:right}
+.repair-comparison th:first-child {text-align:left}
+.repair-comparison td:last-child {background:var(--wash)}
+.repair-delta {display:block;color:#913828;font-size:13px;font-weight:600}
+@media(max-width:650px){
+  .budget-preview-wrap {padding:5px 0 6px 18px}
+  .budget-preview {padding:17px 16px 17px 35px}
+  .budget-preview-stub {left:-13px;bottom:-6px;width:65px;height:82px}
+  .budget-preview-title {font-size:16px}
+}
